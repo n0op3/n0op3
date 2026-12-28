@@ -8,7 +8,7 @@ You can check out my portfolio [here](https://n0op3.github.io).
 ## Skills
   <b>OSes</b>
 
-  [![OS](https://skills.syvixor.com/api/icons?i=linux,nixos,arch,ubuntu,debian,windows)](https://skillicons.dev)
+  ![OS](https://skills.syvixor.com/api/icons?i=linux,nixos,arch,ubuntu,debian,windows)
   
   <b>Tools</b>
   
