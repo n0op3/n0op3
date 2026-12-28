@@ -1,9 +1,7 @@
-<img src="assets/torii.png" style="width: 100%"/> 
+# 👋 Hi there ❄️
+I've been a Linux and programming hobbyist since around 2018. I started out learning Java back on Windows, then dug deeper into computers, learned C++, Rust, dabbled in C, Go, and others. After distrohopping a bit and daily driving Arch for a few years, I landed on NixOS, and I'm currently experimenting with [finix](https://github.com/finix-community) as a lighter, faster, more modular Nix-based OS. Nix is my main current interest.
 
-# <img src="assets/logo.svg" style="width: 24px"/> About Me
-Started to code at the age of 10. My first language was Java, then I moved on to more low-level ones; I learned C++, some basic C and Rust, failed at embracing Go, learned more tooling like Neovim and build systems, installed my first Linux distro (Ubuntu) at the age of 13, and a year later switched to Arch, which was my daily driver for a long time (with a detour to Artix for a moment, but too many things turned out to be SystemD-dependent). However, the difficult maintenance and instability has piled up over all these years, so I finally landed on NixOS in January 28th, 2026. I really think I'll be staying on this one for a while though.
-
-Also, eventually I learned enough Go to be able to contribute to open-source projects.
+In my spare time, I like to learn about Japanese culture and language, listen to music, or dip my toes in arts like piano or drawing.
 
 You can check out my portfolio [here](https://n0op3.github.io).
 
@@ -19,10 +17,5 @@ You can check out my portfolio [here](https://n0op3.github.io).
   <b>Languages</b>
   
 ![Languages](https://skills.syvixor.com/api/icons?i=rust,cpp,java,nixos)
-
-## Private repos
-*"Well, I don't have to tell you all about them, but what I can tell you is that I have a lot of those."* - [@Vaxry](https://www.github.com/vaxerski)
-##### *email: n0op3@proton.me*
-##### *Logo and header art made by me*
 
 ![](https://komarev.com/ghpvc/?username=n0op3)
