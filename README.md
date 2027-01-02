@@ -3,7 +3,7 @@ I've been a Linux and programming hobbyist since around 2018. I started out lear
 
 In my spare time, I like to learn about Japanese culture and language, listen to music, or dip my toes in arts like piano or drawing.
 
-You can check out my portfolio [here](https://n0op3.github.io).
+You can check out my portfolio [here](https://typedRem.github.io).
 
 ## Skills
   <b>OSes</b>
@@ -18,4 +18,4 @@ You can check out my portfolio [here](https://n0op3.github.io).
   
 ![Languages](https://skills.syvixor.com/api/icons?i=rust,cpp,java,nixos)
 
-![](https://komarev.com/ghpvc/?username=n0op3)
+![](https://komarev.com/ghpvc/?username=typedRem)
